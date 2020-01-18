@@ -9,3 +9,7 @@ Task list
 * About the author
 * Contact us
 * Paypal integration
+
+Bugs/Fixes
+
+* Overall Grid for all main containers to display content (Grid with padding for AppBar)
