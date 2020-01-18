@@ -6,5 +6,6 @@ Task list
 * Navigation changes (App Bar)
 * Content viewer architecture/layout
 * About us
+* About the author
 * Contact us
 * Paypal integration
