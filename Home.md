@@ -7,7 +7,7 @@ Task list
 * Content viewer architecture/layout
 * About us
 * About the author
-* Contact us
+* ~~Contact us~~
 * Paypal integration
 
 Bugs/Fixes
