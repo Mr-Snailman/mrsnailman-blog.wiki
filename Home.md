@@ -13,3 +13,4 @@ Task list
 Bugs/Fixes
 
 * ~~Overall Grid for all main containers to display content (Grid with padding for AppBar)~~
+* MenuItem to Menu Bar in AppBar
