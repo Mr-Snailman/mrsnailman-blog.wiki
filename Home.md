@@ -12,4 +12,4 @@ Task list
 
 Bugs/Fixes
 
-* Overall Grid for all main containers to display content (Grid with padding for AppBar)
+* ~~Overall Grid for all main containers to display content (Grid with padding for AppBar)~~
