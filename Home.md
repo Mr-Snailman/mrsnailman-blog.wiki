@@ -9,9 +9,11 @@ Task list
 * ~~About the author~~
 * ~~Contact us~~
 * Paypal integration
-* Social Media Icons
+* ~~Social Media Icons~~
+* Logo Design
 
 Bugs/Fixes
 
 * ~~Overall Grid for all main containers to display content (Grid with padding for AppBar)~~
-* MenuItem to Menu Bar in AppBar
+* ~~MenuItem to Menu Bar in AppBar~~
+* Need different default font (besides Dungeon for titles and such; DND font?)
