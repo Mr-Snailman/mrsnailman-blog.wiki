@@ -9,6 +9,7 @@ Task list
 * ~~About the author~~
 * ~~Contact us~~
 * Paypal integration
+* Social Media Icons
 
 Bugs/Fixes
 
