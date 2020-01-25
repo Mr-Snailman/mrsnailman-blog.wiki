@@ -12,8 +12,21 @@ Task list
 * ~~Social Media Icons~~
 * Logo Design
 
+Home Page
+
+* Title and small about section
+* Short view of most recent blogs
+* link to contact-us
+
+Blog/Content
+
+* Short view for Home Page
+* Side bar for history (Link for full page of Blog posts)
+* Full Blog article (Template for this)
+
 Bugs/Fixes
 
 * ~~Overall Grid for all main containers to display content (Grid with padding for AppBar)~~
 * ~~MenuItem to Menu Bar in AppBar~~
 * Need different default font (besides Dungeon for titles and such; DND font?)
+
