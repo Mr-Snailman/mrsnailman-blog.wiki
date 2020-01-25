@@ -8,7 +8,7 @@ Task list
 * ~~About us~~
 * ~~About the author~~
 * ~~Contact us~~
-* Paypal integration
+* ~~Paypal integration~~
 * ~~Social Media Icons~~
 * Logo Design
 
