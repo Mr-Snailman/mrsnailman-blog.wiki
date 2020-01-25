@@ -4,13 +4,14 @@ Task list
 
 * ~~Font family vs Title Font~~
 * ~~Navigation changes (App Bar)~~
-* Content viewer architecture/layout
+* ~~Content viewer architecture/layout~~
 * ~~About us~~
 * ~~About the author~~
 * ~~Contact us~~
 * ~~Paypal integration~~
 * ~~Social Media Icons~~
 * Logo Design
+* Subscribe (Email) -- Requires server/service
 
 Home Page
 
@@ -20,9 +21,8 @@ Home Page
 
 Blog/Content
 
-* Short view for Home Page
-* Side bar for history (Link for full page of Blog posts)
-* Full Blog article (Template for this)
+* listing/history as main view (Link for full page of Blog posts)
+* ~~Full Blog article (Template for this)~~
 
 Bugs/Fixes
 
