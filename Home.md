@@ -15,13 +15,13 @@ Task list
 
 Home Page
 
-* Title and small about section
-* Short view of most recent blogs
-* link to contact-us
+* ~~Title~~ and small about section
+* ~~Short view of most recent blogs~~
+* ~~link to contact-us~~
 
 Blog/Content
 
-* listing/history as main view (Link for full page of Blog posts)
+* ~~listing/history as main view (Link for full page of Blog posts)~~
 * ~~Full Blog article (Template for this)~~
 
 Bugs/Fixes
