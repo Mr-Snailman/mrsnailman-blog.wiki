@@ -18,6 +18,8 @@ Home Page
 * ~~Title~~ and small about section
 * ~~Short view of most recent blogs~~
 * ~~link to contact-us~~
+* Server-side rendering
+* Meta Tags for Google Search
 
 Blog/Content
 
@@ -29,4 +31,5 @@ Bugs/Fixes
 * ~~Overall Grid for all main containers to display content (Grid with padding for AppBar)~~
 * ~~MenuItem to Menu Bar in AppBar~~
 * Need different default font (besides Dungeon for titles and such; DND font?)
+* Mobile support
 
