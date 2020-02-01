@@ -12,14 +12,14 @@ Task list
 * ~~Social Media Icons~~
 * Logo Design
 * Subscribe (Email) -- Requires server/service
+* Server-side rendering
+* Meta Tags for Google Search
 
 Home Page
 
 * ~~Title~~ and small about section
 * ~~Short view of most recent blogs~~
 * ~~link to contact-us~~
-* Server-side rendering
-* Meta Tags for Google Search
 
 Blog/Content
 
