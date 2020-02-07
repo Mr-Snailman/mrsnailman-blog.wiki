@@ -31,5 +31,5 @@ Bugs/Fixes
 * ~~Overall Grid for all main containers to display content (Grid with padding for AppBar)~~
 * ~~MenuItem to Menu Bar in AppBar~~
 * Need different default font (besides Dungeon for titles and such; DND font?)
-* Mobile support
+* Mobile support (Need to fix mobile only version; Main Wrapper is not Paper, uses whole screen)
 
