@@ -9,6 +9,7 @@ Task list
     * https://redux.js.org/recipes/server-rendering
     * https://reacttraining.com/react-router/web/guides/server-rendering
     * https://material-ui.com/guides/server-rendering/#server-rendering
+        * https://stackoverflow.com/a/57457362
 * Meta Tags for Google Search
 
 Home Page
