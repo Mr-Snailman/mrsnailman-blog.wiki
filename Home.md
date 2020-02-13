@@ -5,6 +5,10 @@ Task list
 * Logo Design
 * Subscribe (Email) -- Requires server/service
 * Server-side rendering
+    * https://reactjs.org/docs/react-dom-server.html
+    * https://redux.js.org/recipes/server-rendering
+    * https://alligator.io/react/server-side-rendering/
+    * https://alligator.io/react/react-router-ssr/
 * Meta Tags for Google Search
 
 Home Page
