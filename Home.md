@@ -7,6 +7,7 @@ Task list
 * Server-side rendering
     * https://reactjs.org/docs/react-dom-server.html
     * https://redux.js.org/recipes/server-rendering
+    * https://reacttraining.com/react-router/web/guides/server-rendering
     * https://alligator.io/react/server-side-rendering/
     * https://alligator.io/react/react-router-ssr/
 * Meta Tags for Google Search
