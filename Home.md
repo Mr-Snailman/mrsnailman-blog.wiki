@@ -8,6 +8,7 @@ Task list
     * https://github.com/superhighfives/an-almost-static-stack
     * react-snap or react-snapshot...
 * Meta Tags for Google Search (AKA react-helmet)
+* pre-renderer for blog articles is just the MD file?
 
 Home Page
 
