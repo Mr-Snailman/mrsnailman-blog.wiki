@@ -7,7 +7,7 @@ Task list
 * Server-side rendering
     * https://github.com/superhighfives/an-almost-static-stack
     * react-snap or react-snapshot...
-* Meta Tags for Google Search
+* Meta Tags for Google Search (AKA react-helmet)
 
 Home Page
 
