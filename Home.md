@@ -6,7 +6,7 @@ Task list
 * Subscribe (Email) -- Requires server/service
 * Server-side rendering
     * https://github.com/superhighfives/an-almost-static-stack
-    * react-snap or react-snapshot...
+    * react-snap: https://github.com/stereobooster/react-snap/issues/99
 * Meta Tags for Google Search (AKA react-helmet)
 * pre-renderer for blog articles is just the MD file?
 
