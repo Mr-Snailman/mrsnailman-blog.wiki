@@ -9,6 +9,7 @@ Task list
 * Load images via bundle instead of assets
 * Tap-list
 * 404 page
+* Redux state loading in react-snap?
 
 Bugs/Fixes
 
