@@ -2,7 +2,7 @@ Welcome to the mrsnailman-blog wiki!
 
 Task list
 
-* Logo Design
+* Logo Design (favicon too)
 * Subscribe (Email) -- Requires server/service
 * Meta Tags for Google Search
 * Pre-render for blog articles is just the MD file? -- Figure out with Suspense/Lazy Load and React-snap
