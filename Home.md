@@ -9,6 +9,7 @@ Task list
 * Load images via bundle instead of assets
 * Tap-list
 * 404 page
+* Home page shortly renders first; need to fix this with react-snap and redux loading.
 
 Bugs/Fixes
 
