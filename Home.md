@@ -8,6 +8,7 @@ Task list
 * Pre-render for blog articles is just the MD file? -- Figure out with Suspense/Lazy Load and React-snap
 * Load images via bundle instead of assets
 * Tap-list
+* 404 page
 
 Bugs/Fixes
 
