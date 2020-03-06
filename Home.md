@@ -7,10 +7,9 @@ Task list
 * Load images via bundle instead of assets
 * Tap-list
 * 404 page
+* WHY DOES THE APP FLASH EVERY TIME...?
 
 Bugs/Fixes
 
 * Need different default font (besides Dungeon for titles and such; DND font?)
 * MenuItem component usage (click through on menu is only on words, not MenuItem)
-* Social Media Icons alignment
-* App Flashing on Initial Load
