@@ -6,8 +6,6 @@ Task list
 * Convert MD to straight JSX
 * Load images via bundle instead of assets
 * Tap-list
-* 404 page
-* WHY DOES THE APP FLASH EVERY TIME...?
 
 Bugs/Fixes
 
