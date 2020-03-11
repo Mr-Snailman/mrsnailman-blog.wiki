@@ -7,5 +7,3 @@ Task list
 * Subscribe (Email) -- Requires server/service
 
 Bugs/Fixes
-
-* Need different default font (besides Dungeon for titles and such; DND font?)
