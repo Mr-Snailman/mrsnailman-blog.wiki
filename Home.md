@@ -9,4 +9,3 @@ Task list
 Bugs/Fixes
 
 * Need different default font (besides Dungeon for titles and such; DND font?)
-* MenuItem component usage (click through on menu is only on words, not MenuItem)
