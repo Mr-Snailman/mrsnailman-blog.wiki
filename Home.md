@@ -1,6 +1,5 @@
 Task list
 
-* Load images via bundle instead of assets
 * Article tags (categories?)
 * Search/Word map of tags for blog posts
 * Tap-list, Recipes
