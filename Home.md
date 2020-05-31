@@ -1,10 +1,12 @@
 Task list
-
 * Article tags (categories?)
 * Word cloud of tags for blog posts
+* Next/Previous blog post navigation while on an article
+
+Additional Apps
 * Tap-list
 * Recipes
-* Subscribe (Email) -- Requires server/service
-* Comments on each article (requires backend)
 
-Bugs/Fixes
+Server/Backend
+* Subscribe (Email)
+* Comments on each article
