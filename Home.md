@@ -1,5 +1,6 @@
 Task list
-* Photos per article and card
+* Breadcrumbs
+* Scroll on page after navigate should go back to top (Blog entries -> Blog article doesn't scroll to top)
 * Article tags (categories?)
 * Word cloud of tags for blog posts
 * Next/Previous blog post navigation while on an article
